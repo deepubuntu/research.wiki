@@ -1,2 +1,3 @@
-- https://arxiv.org/html/2401.01454v1
-- https://arxiv.org/abs/2104.11892
+- https://www.234designers.com/
+- https://www.lunor.design/library/60c54d3b-e214-4181-8f0b-d4581b17b605
+- https://heywebwave.com/
